@@ -1,4 +1,4 @@
-def longest_word(text):
+def longest_word(tex):
     words = text.split()
     return max(words, key=len)
 
